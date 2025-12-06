@@ -1,0 +1,23 @@
+{
+  "name": "lexiflow-x",
+  "version": "1.0.0",
+  "description": "",
+  "main": "detect.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akshith72/lexiflow-x.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Akshith72/lexiflow-x/issues"
+  },
+  "homepage": "https://github.com/Akshith72/lexiflow-x#readme"
+}
